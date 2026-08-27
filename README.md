@@ -1,29 +1,11 @@
 # SecureID - IAM Authentication & Registration System
 
-A complete, production-ready authentication system built with **Node.js/Express** backend and **HTML/CSS/JavaScript** frontend. Implements secure registration, login, OTP-based MFA, session management, and JWT authentication.
-
----
-
-## 📋 Table of Contents
-
-- [Features](#features)
-- [Project Structure](#project-structure)
-- [Prerequisites](#prerequisites)
-- [Installation](#installation)
-- [Running the Application](#running-the-application)
-- [API Documentation](#api-documentation)
-- [Authentication Flows](#authentication-flows)
-- [Security Features](#security-features)
-- [Design Implementation](#design-implementation)
-- [Testing](#testing)
-- [Lighthouse Performance](#lighthouse-performance)
-
----
+A authentication system. Implements secure registration, login, OTP based MFA, session management, and JWT authentication.
 
 ## ✨ Features
 
 ### Registration Flow
-- Full registration form with real-time validation
+- Full registration form with real time validation
 - Email OTP verification (6-digit code)
 - SMS OTP verification (6-digit code)
 - Password strength indicator with live feedback
@@ -39,11 +21,11 @@ A complete, production-ready authentication system built with **Node.js/Express*
 - MFA challenge after successful credentials
 
 ### OTP / MFA
-- Server-generated 6-digit OTPs
+- Server generated 6-digit OTPs
 - OTP expiry timer (5 minutes)
 - Resend code functionality with cooldown (25 seconds)
 - Maximum 3 verification attempts
-- Single-use OTPs (invalidated after verification)
+- Single use OTPs (invalidated after verification)
 - Visual error states for wrong/expired codes
 
 ### Session Management
